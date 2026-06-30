@@ -7,8 +7,7 @@ ig_*.html
 x_*.html
 nitter*.html
 synd*.html
-scrape.log
-rescrape_x*.log
+*.log
 artists_test.json
 
 # Claude / preview tooling
