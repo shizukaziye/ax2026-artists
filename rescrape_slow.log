@@ -1,0 +1,233 @@
+/Users/shizukaziye/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Total: 376; to re-fetch X for: 212 (sorted by score; delay=30.0s cooldown=300.0s)
+  [1/212] Serafleur                       X=124751  err=None  fixed=1 fail=0
+  [2/212] Mahoukarp                       X=207339  err=None  fixed=2 fail=0
+  [3/212] oxcoxa                          X=117892  err=None  fixed=3 fail=0
+  [4/212] Art of Yingzong Xin             X=47746  err=None  fixed=4 fail=0
+  [5/212] Mhuyo                           X=240368  err=None  fixed=5 fail=0
+  [6/212] Shannanigans                    X=5174  err=None  fixed=6 fail=0
+  [7/212] Yvotoro                         X=105949  err=None  fixed=7 fail=0
+  [8/212] phd in omegaverse               X=108792  err=None  fixed=8 fail=0
+  [9/212] LucidSky                        X=130034  err=None  fixed=9 fail=0
+  [10/212] Mary Ainza                      X=None  err=user-not-found  fixed=9 fail=0
+  [11/212] ONIONLABS                       X=68818  err=None  fixed=10 fail=0
+  [12/212] Mualcaina 429, sleeping 62s (attempt 1/3)
+  [12/212] Mualcaina 429, sleeping 93s (attempt 2/3)
+  [12/212] Mualcaina 429, sleeping 123s (attempt 3/3)
+  [12/212] Mualcaina                       X=None  err=http:429  fixed=10 fail=1
+  -- rate-limited, cooling down 300s
+  [13/212] Duludulu Design                 X=10924  err=None  fixed=11 fail=1
+  [14/212] Bionyo Illustrations            X=15388  err=None  fixed=12 fail=1
+  [15/212] vonnabeee                       X=63638  err=None  fixed=13 fail=1
+  [16/212] ByronB Art                      X=84355  err=None  fixed=14 fail=1
+  [17/212] Tofublock                       X=None  err=user-not-found  fixed=14 fail=1
+  [18/212] Modoodles                       X=None  err=user-not-found  fixed=14 fail=1
+  [19/212] psychosnroses                   X=18212  err=None  fixed=15 fail=1
+  [20/212] stripedpants                    X=10727  err=None  fixed=16 fail=1
+  [21/212] Genicecream                     X=141674  err=None  fixed=17 fail=1
+  [22/212] eggumu                          X=None  err=user-not-found  fixed=17 fail=1
+  [23/212] pemprika                        X=54361  err=None  fixed=18 fail=1
+  [24/212] Cloudkourin                     X=15073  err=None  fixed=19 fail=1
+  [25/212] kozdoma                         X=22082  err=None  fixed=20 fail=1
+  [26/212] PEPPERONCCINI                   X=30165  err=None  fixed=21 fail=1
+  [27/212] jeaninidraws                    X=10458  err=None  fixed=22 fail=1
+  [28/212] Tenshika                        X=14210  err=None  fixed=23 fail=1
+  [29/212] Munette                         X=34194  err=None  fixed=24 fail=1
+  [30/212] oyinniex                        X=16311  err=None  fixed=25 fail=1
+  [31/212] Gigi Murakami                   X=3312  err=None  fixed=26 fail=1
+  [32/212] Cypritree 429, sleeping 62s (attempt 1/3)
+  [32/212] Cypritree 429, sleeping 90s (attempt 2/3)
+  [32/212] Cypritree                       X=19271  err=None  fixed=27 fail=1
+  [33/212] judgedarts                      X=20660  err=None  fixed=28 fail=1
+  [34/212] lynuyu                          X=2613  err=None  fixed=29 fail=1
+  [35/212] DrawnbyIvy                      X=None  err=user-not-found  fixed=29 fail=1
+  [36/212] grapeDraws                      X=74460  err=None  fixed=30 fail=1
+  [37/212] huoolong                        X=None  err=user-not-found  fixed=30 fail=1
+  [38/212] Batsouppe                       X=5586  err=None  fixed=31 fail=1
+  [39/212] EyYoJimbo                       X=19602  err=None  fixed=32 fail=1
+  [40/212] tncts                           X=18563  err=None  fixed=33 fail=1
+  [41/212] slowcurse                       X=3981  err=None  fixed=34 fail=1
+  [42/212] Star*Salts                      X=64325  err=None  fixed=35 fail=1
+  [43/212] ItmeZ                           X=3500  err=None  fixed=36 fail=1
+  [44/212] Mafora                          X=None  err=user-not-found  fixed=36 fail=1
+  [45/212] SugarFree by Kamui              X=7918  err=None  fixed=37 fail=1
+  [46/212] JingJiArt                       X=4231  err=None  fixed=38 fail=1
+  [47/212] Kitagiannu                      X=1364  err=None  fixed=39 fail=1
+  [48/212] NXCTES                          X=26077  err=None  fixed=40 fail=1
+  [49/212] CeeVee Illustrations            X=None  err=user-not-found  fixed=40 fail=1
+  [50/212] Mixunii                         X=None  err=user-not-found  fixed=40 fail=1
+  [51/212] haiyun                          X=14910  err=None  fixed=41 fail=1
+  [52/212] jeluto                          X=51057  err=None  fixed=42 fail=1
+  [53/212] SadinYellow                     X=7447  err=None  fixed=43 fail=1
+  [54/212] soaporsalad                     X=3660  err=None  fixed=44 fail=1
+  [55/212] Maintaining Mediocrity          X=None  err=user-not-found  fixed=44 fail=1
+  [56/212] xinillus 429, sleeping 64s (attempt 1/3)
+  [56/212] xinillus 429, sleeping 91s (attempt 2/3)
+  [56/212] xinillus                        X=None  err=user-not-found  fixed=44 fail=1
+  [57/212] CHIOU!                          X=26334  err=None  fixed=45 fail=1
+  [58/212] SpaceDey                        X=17060  err=None  fixed=46 fail=1
+  [59/212] Hammling Illustrations          X=7748  err=None  fixed=47 fail=1
+  [60/212] Meltyrice                       X=137810  err=None  fixed=48 fail=1
+  [61/212] oastlv                          X=109204  err=None  fixed=49 fail=1
+  [62/212] Daumilk                         X=22742  err=None  fixed=50 fail=1
+  [63/212] Harmony Gong                    X=None  err=user-not-found  fixed=50 fail=1
+  [64/212] Kaizuart                        X=None  err=user-not-found  fixed=50 fail=1
+  [65/212] yoojucha                        X=22604  err=None  fixed=51 fail=1
+  [66/212] ZEROTYPE                        X=5201  err=None  fixed=52 fail=1
+  [67/212] darumacat                       X=None  err=user-not-found  fixed=52 fail=1
+  [68/212] IdentityPollution               X=16749  err=None  fixed=53 fail=1
+  [69/212] imjamiejamzz                    X=None  err=user-not-found  fixed=53 fail=1
+  [70/212] pakeji                          X=None  err=user-not-found  fixed=53 fail=1
+  [71/212] GYUPPIIMART                     X=7229  err=None  fixed=54 fail=1
+  [72/212] jeanpanzie                      X=9826  err=None  fixed=55 fail=1
+  [73/212] Purrresa_Designs                X=None  err=user-not-found  fixed=55 fail=1
+  [74/212] ShinySeabass                    X=6318  err=None  fixed=56 fail=1
+  [75/212] Sleepyrogue                     X=None  err=user-not-found  fixed=56 fail=1
+  [76/212] Superlens                       X=16105  err=None  fixed=57 fail=1
+  [77/212] tokimekiwaku 429, sleeping 62s (attempt 1/3)
+  [77/212] tokimekiwaku 429, sleeping 93s (attempt 2/3)
+  [77/212] tokimekiwaku 429, sleeping 123s (attempt 3/3)
+  [77/212] tokimekiwaku                    X=None  err=http:429  fixed=57 fail=2
+  -- rate-limited, cooling down 300s
+  [78/212] Senpai Sauce                    X=58203  err=None  fixed=58 fail=2
+  [79/212] Kaejunni                        X=None  err=user-not-found  fixed=58 fail=2
+  [80/212] Killamon                        X=8319  err=None  fixed=59 fail=2
+  [81/212] Patchworkpoison                 X=4819  err=None  fixed=60 fail=2
+  [82/212] Seiji606                        X=6420  err=None  fixed=61 fail=2
+  [83/212] Fifth Element Pins              X=None  err=user-not-found  fixed=61 fail=2
+  [84/212] ToastyLibertea                  X=2730  err=None  fixed=62 fail=2
+  [85/212] BubbleTeaPenguin                X=12241  err=None  fixed=63 fail=2
+  [86/212] CATDADSHOP                      X=39408  err=None  fixed=64 fail=2
+  [87/212] cattpucino                      X=None  err=user-not-found  fixed=64 fail=2
+  [88/212] cheppoly                        X=31731  err=None  fixed=65 fail=2
+  [89/212] cherrypugpie                    X=17843  err=None  fixed=66 fail=2
+  [90/212] Darwin Rose Studio              X=2206  err=None  fixed=67 fail=2
+  [91/212] Deacon Shaw                     X=4562  err=None  fixed=68 fail=2
+  [92/212] Rockmanananananananananananana  X=None  err=user-not-found  fixed=68 fail=2
+  [93/212] Cotton Angel                    X=17181  err=None  fixed=69 fail=2
+  [94/212] Noctem                          X=31423  err=None  fixed=70 fail=2
+  [95/212] Yanimator Art                   X=None  err=user-not-found  fixed=70 fail=2
+  [96/212] From Caliko                     X=3993  err=None  fixed=71 fail=2
+  [97/212] Belli-buttons                   X=1579  err=None  fixed=72 fail=2
+  [98/212] tkimichi                        X=3478  err=None  fixed=73 fail=2
+  [99/212] ceyranu                         X=None  err=user-not-found  fixed=73 fail=2
+  [100/212] mayooracha                      X=4073  err=None  fixed=74 fail=2
+  [101/212] Migzy Co                        X=None  err=user-not-found  fixed=74 fail=2
+  [102/212] radiostarkiller                 X=None  err=user-not-found  fixed=74 fail=2
+  [103/212] Kwnce                           X=None  err=user-not-found  fixed=74 fail=2
+  [104/212] emmikn                          X=65252  err=None  fixed=75 fail=2
+  [105/212] SirDinhosaur                    X=7415  err=None  fixed=76 fail=2
+  [106/212] emilieevo                       X=None  err=user-not-found  fixed=76 fail=2
+  [107/212] RiN! Studio                     X=None  err=user-not-found  fixed=76 fail=2
+  [108/212] ItsJustSuppi                    X=47071  err=None  fixed=77 fail=2
+  [109/212] Suni                            X=10414  err=None  fixed=78 fail=2
+  [110/212] Moka Mart                       X=None  err=user-not-found  fixed=78 fail=2
+  [111/212] ToraPop                         X=2362  err=None  fixed=79 fail=2
+  [112/212] mtsugarr                        X=None  err=user-not-found  fixed=79 fail=2
+  [113/212] Popoalu                         X=30326  err=None  fixed=80 fail=2
+  [114/212] Hyperbooster Studio             X=None  err=user-not-found  fixed=80 fail=2
+  [115/212] Toefuw                          X=4415  err=None  fixed=81 fail=2
+  [116/212] Paperlarva                      X=11106  err=None  fixed=82 fail=2
+  [117/212] chocojax                        X=26900  err=None  fixed=83 fail=2
+  [118/212] onhiku                          X=7779  err=None  fixed=84 fail=2
+  [119/212] riiein                          X=116876  err=None  fixed=85 fail=2
+  [120/212] iirokagi                        X=5650  err=None  fixed=86 fail=2
+  [121/212] bearibop                        X=2311  err=None  fixed=87 fail=2
+  [122/212] ImdrunkonTea Art                X=34332  err=None  fixed=88 fail=2
+  [123/212] illu_Zn                         X=16477  err=None  fixed=89 fail=2
+  [124/212] GnomicGabby                     X=4504  err=None  fixed=90 fail=2
+  [125/212] Art by Yuxine                   X=32247  err=None  fixed=91 fail=2
+  [126/212] pupchans                        X=5475  err=None  fixed=92 fail=2
+  [127/212] LeaTanuko's Wardrobes           X=1667  err=None  fixed=93 fail=2
+  [128/212] Kittygorian                     X=None  err=user-not-found  fixed=93 fail=2
+  [129/212] DEVILWARU                       X=None  err=user-not-found  fixed=93 fail=2
+  [130/212] Hynori                          X=3682  err=None  fixed=94 fail=2
+  [131/212] pokomero_                       X=10044  err=None  fixed=95 fail=2
+  [132/212] Frog Well Art                   X=10448  err=None  fixed=96 fail=2
+  [133/212] posebean                        X=10932  err=None  fixed=97 fail=2
+  [134/212] Yaoiscum                        X=None  err=user-not-found  fixed=97 fail=2
+  [135/212] Chumaruko                       X=None  err=user-not-found  fixed=97 fail=2
+  [136/212] Jayperior                       X=5427  err=None  fixed=98 fail=2
+  [137/212] slepyborb                       X=1159  err=None  fixed=99 fail=2
+  [138/212] Nemururin                       X=20971  err=None  fixed=100 fail=2
+  [139/212] harvestkitty                    X=3205  err=None  fixed=101 fail=2
+  [140/212] raneblu                         X=39645  err=None  fixed=102 fail=2
+  [141/212] Freeze-Ex                       X=18104  err=None  fixed=103 fail=2
+  [142/212] Ridge Hirano                    X=None  err=user-not-found  fixed=103 fail=2
+  [143/212] Brady Evans                     X=None  err=user-not-found  fixed=103 fail=2
+  [144/212] Runeechan                       X=None  err=user-not-found  fixed=103 fail=2
+  [145/212] iwantyoursoda                   X=None  err=user-not-found  fixed=103 fail=2
+  [146/212] Mintimeli                       X=None  err=user-not-found  fixed=103 fail=2
+  [147/212] BurntGreenTea                   X=29960  err=None  fixed=104 fail=2
+  [148/212] Gazeki Art                      X=None  err=user-not-found  fixed=104 fail=2
+  [149/212] Memorille 429, sleeping 62s (attempt 1/3)
+  [149/212] Memorille 429, sleeping 94s (attempt 2/3)
+  [149/212] Memorille 429, sleeping 121s (attempt 3/3)
+  [149/212] Memorille                       X=None  err=http:429  fixed=104 fail=3
+  -- rate-limited, cooling down 300s
+  [150/212] chuteki                         X=1949  err=None  fixed=105 fail=3
+  [151/212] Goyobo Studio                   X=None  err=user-not-found  fixed=105 fail=3
+  [152/212] Cookiestraw                     X=3038  err=None  fixed=106 fail=3
+  [153/212] Exodam Artworks                 X=11144  err=None  fixed=107 fail=3
+  [154/212] Nacreous                        X=None  err=user-not-found  fixed=107 fail=3
+  [155/212] Canella Creations               X=None  err=user-not-found  fixed=107 fail=3
+  [156/212] Qiyamii                         X=None  err=user-not-found  fixed=107 fail=3
+  [157/212] PaletteGhost                    X=2227  err=None  fixed=108 fail=3
+  [158/212] Xarinesca                       X=None  err=user-not-found  fixed=108 fail=3
+  [159/212] Maeca Art                       X=1348  err=None  fixed=109 fail=3
+  [160/212] Subconscious Realms             X=None  err=user-not-found  fixed=109 fail=3
+  [161/212] tanjumie                        X=2300  err=None  fixed=110 fail=3
+  [162/212] Shimmering Willow               X=None  err=user-not-found  fixed=110 fail=3
+  [163/212] KrazehKai                       X=48691  err=None  fixed=111 fail=3
+  [164/212] banh.bells                      X=None  err=user-not-found  fixed=111 fail=3
+  [165/212] Deerlette                       X=None  err=user-not-found  fixed=111 fail=3
+  [166/212] Pecopicopeko                    X=1134  err=None  fixed=112 fail=3
+  [167/212] Yimmygee                        X=19655  err=None  fixed=113 fail=3
+  [168/212] daphodoodle                     X=3998  err=None  fixed=114 fail=3
+  [169/212] Pochaimo                        X=9948  err=None  fixed=115 fail=3
+  [170/212] Cesela                          X=11370  err=None  fixed=116 fail=3
+  [171/212] AthenaWyrm                      X=94950  err=None  fixed=117 fail=3
+  [172/212] Requiemofkings                  X=None  err=user-not-found  fixed=117 fail=3
+  [173/212] TOTALLYiRYANiC                  X=None  err=user-not-found  fixed=117 fail=3
+  [174/212] Nekoweko Studio                 X=None  err=user-not-found  fixed=117 fail=3
+  [175/212] Robotspacejelly                 X=8098  err=None  fixed=118 fail=3
+  [176/212] Tarobun 429, sleeping 61s (attempt 1/3)
+  [176/212] Tarobun                         X=None  err=user-not-found  fixed=118 fail=3
+  [177/212] Created by OUSIA.               X=825  err=None  fixed=119 fail=3
+  [178/212] Vanescere Art                   X=None  err=user-not-found  fixed=119 fail=3
+  [179/212] Kaeilash                        X=2355  err=None  fixed=120 fail=3
+  [180/212] Manabananas                     X=None  err=user-not-found  fixed=120 fail=3
+  [181/212] Breemo Art                      X=None  err=user-not-found  fixed=120 fail=3
+  [182/212] gdacted                         X=2314  err=None  fixed=121 fail=3
+  [183/212] HanaeKariko                     X=3802  err=None  fixed=122 fail=3
+  [184/212] MartyPCSR                       X=6185  err=None  fixed=123 fail=3
+  [185/212] sin                             X=31937  err=None  fixed=124 fail=3
+  [186/212] Galorious Art                   X=None  err=user-not-found  fixed=124 fail=3
+  [187/212] khuwun                          X=2087  err=None  fixed=125 fail=3
+  [188/212] kobacake                        X=8056  err=None  fixed=126 fail=3
+  [189/212] Space Fruit Shop                X=None  err=user-not-found  fixed=126 fail=3
+  [190/212] Tadano Club                     X=None  err=user-not-found  fixed=126 fail=3
+  [191/212] gelatincups                     X=504  err=None  fixed=127 fail=3
+  [192/212] wheeskars                       X=1801  err=None  fixed=128 fail=3
+  [193/212] hazmaten                        X=9151  err=None  fixed=129 fail=3
+  [194/212] Soksusu                         X=None  err=user-not-found  fixed=129 fail=3
+  [195/212] Chinnpi                         X=None  err=user-not-found  fixed=129 fail=3
+  [196/212] beet                            X=1012  err=None  fixed=130 fail=3
+  [197/212] claireiosity                    X=73696  err=None  fixed=131 fail=3
+  [198/212] Deckitout                       X=8093  err=None  fixed=132 fail=3
+  [199/212] Diyokama                        X=120817  err=None  fixed=133 fail=3
+  [200/212] dreadwyrmtrance                 X=16977  err=None  fixed=134 fail=3
+  [201/212] dunesand                        X=54706  err=None  fixed=135 fail=3
+  [202/212] epitomime                       X=2643  err=None  fixed=136 fail=3
+  [203/212] fuwaffy                         X=93056  err=None  fixed=137 fail=3
+  [204/212] HANH CHU                        X=61017  err=None  fixed=138 fail=3
+  [205/212] Hasu                            X=20923  err=None  fixed=139 fail=3
+  [206/212] ippers                          X=112080  err=None  fixed=140 fail=3
+  [207/212] limpachi                        X=3046  err=None  fixed=141 fail=3
+  [208/212] miisoup                         X=None  err=user-not-found  fixed=141 fail=3
+  [209/212] NyamenRamen                     X=756  err=None  fixed=142 fail=3
+  [210/212] SiZNArt                         X=None  err=user-not-found  fixed=142 fail=3
+  [211/212] verraise                        X=2814  err=None  fixed=143 fail=3
+  [212/212] Yokokins                        X=None  err=user-not-found  fixed=143 fail=3
+Done. fixed=143 perma_fail=3
