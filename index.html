@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>AX 2026 Artist Alley — Ranked by Social Following</title>
-<meta name="description" content="The Anime Expo 2026 Artist Alley list, ranked by composite Twitter/X + Instagram follower count." />
+<meta name="description" content="The Anime Expo 2026 Artist Alley list, ranked by combined Twitter/X + Instagram follower count." />
 <style>
   :root {
     --bg: #0d1117;
@@ -176,16 +176,16 @@
 <div class="wrap">
   <header class="page">
     <h1>AX 2026 Artist Alley <span class="accent">ranked</span> by social following</h1>
-    <div class="sub">All <span id="total-count">…</span> artists from the official AX 2026 Artist Alley list, ranked by their composite Twitter/X + Instagram follower count.</div>
+    <div class="sub">All <span id="total-count">…</span> artists from the official AX 2026 Artist Alley list, ranked by their combined Twitter/X + Instagram follower count.</div>
     <div class="stats" id="stats-line"></div>
   </header>
 
   <details class="methodology">
-    <summary>Methodology</summary>
+    <summary>How it works</summary>
     <p><strong>Source list:</strong> The official AX 2026 Artist Alley page at <a href="https://www.anime-expo.org/ax2026aalist/" target="_blank">anime-expo.org/ax2026aalist</a>.</p>
-    <p><strong>Follower counts:</strong> Instagram counts come from each profile's public Open Graph metadata (rounded to the nearest "K" the same way IG displays them — e.g. 29,341 → 29K). Twitter/X counts come from the public syndication embed endpoint and are exact.</p>
-    <p><strong>Composite score:</strong> <code>score = max(IG followers, X followers)</code>. Artists with only one platform are scored on whichever is present. Artists with neither platform (or with private/empty accounts) score 0 and sort last.</p>
-    <p><strong>Caveats:</strong> Counts are a snapshot from when this page was built — they don't refresh live. Some accounts are private, suspended, empty, or use uncommon handles, in which case the count shows as "—". Profile pictures from Instagram use temporary signed URLs and may stop loading after a few days; pictures from X are stable.</p>
+    <p><strong>Follower counts:</strong> Instagram counts come from each profile's public Open Graph metadata (rounded to the nearest "K" the same way IG displays them — for example 29,341 → 29K). Twitter/X counts come from the public syndication embed endpoint and are exact.</p>
+    <p><strong>Combined score:</strong> <code>score = max(IG followers, X followers)</code>. Artists with only one platform score on whichever they have. Artists with neither platform (or with private/empty accounts) score 0 and sort last.</p>
+    <p><strong>Notes:</strong> These counts show where each account stood when this page was built — they don't refresh live. Some accounts are private, suspended, empty, or use uncommon handles, in which case the count shows as "—". Profile pictures from Instagram use temporary signed URLs and may stop loading after a few days; pictures from X are stable.</p>
   </details>
 
   <div class="controls">
@@ -222,7 +222,7 @@
   <div id="empty" class="empty" style="display:none;">No artists match that search.</div>
 
   <footer class="page">
-    Data scraped from public IG og-tags and X syndication API. Composite score = max(IG, X) followers. ·
+    Data comes from public IG og-tags and the X syndication API. Combined score = max(IG, X) followers. ·
     <a href="https://www.anime-expo.org/ax2026aalist/" target="_blank">Official AX list ↗</a>
   </footer>
 </div>
